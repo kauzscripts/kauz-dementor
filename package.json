@@ -1,0 +1,12 @@
+{
+  "name": "kauz-dementor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Play as the Dementor, by Kauz",
+  "mafiahub": {
+    "serverScripts": ["server.js"],
+    "clientScripts": ["client.js"],
+    "files": ["client.js"],
+    "errorBehavior": "restart"
+  }
+}
